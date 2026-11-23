@@ -9,5 +9,6 @@
     ./apps.nix
     ./picom.nix
     ./nodejs.nix
+    ./omp.nix
   ];
 }

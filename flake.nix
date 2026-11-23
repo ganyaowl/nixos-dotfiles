@@ -4,6 +4,7 @@
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz";
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
+    omp.url = "github:can1357/oh-my-pi";
 
     stylix = {
       url = "github:nix-community/stylix/release-26.05";
