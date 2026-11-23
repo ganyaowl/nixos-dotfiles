@@ -48,13 +48,15 @@ in {
             position = "bottom";
             command = "${pkgs.i3}/bin/i3bar --transparency";
             statusCommand = "${pkgs.i3status-rust}/bin/i3status-rs ~/.config/i3status-rust/config-bottom.toml";
-            colors = barStyle.colors // {
-              inherit background;
-              focusedWorkspace = workspace colors.base0D;
-              activeWorkspace = workspace colors.base05;
-              inactiveWorkspace = workspace colors.base03;
-              urgentWorkspace = workspace colors.base08;
-            };
+            colors =
+              barStyle.colors
+              // {
+                inherit background;
+                focusedWorkspace = workspace colors.base0D;
+                activeWorkspace = workspace colors.base05;
+                inactiveWorkspace = workspace colors.base03;
+                urgentWorkspace = workspace colors.base08;
+              };
           }
         )
       ];
