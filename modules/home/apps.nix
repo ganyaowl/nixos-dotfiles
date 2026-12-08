@@ -10,11 +10,9 @@
     brightnessctl
     playerctl
     pavucontrol
-    maim
 
     # Media & Documents viewer
     imv
-    feh
     mpv
     zathura
     glow

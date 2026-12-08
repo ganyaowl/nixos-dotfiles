@@ -42,10 +42,6 @@
     ];
   };
 
-  # Enable the X11 windowing system.
-  # You can disable this if you're only using the Wayland session.
-  services.xserver.enable = true;
-
   services.displayManager.ly = {
     enable = true;
     settings = {
@@ -54,25 +50,7 @@
     };
   };
 
-  # i3wm
-  services.xserver.dpi = 120;
-  services.xserver.windowManager.i3 = {
-    enable = true;
-    extraPackages = with pkgs; [
-      i3status-rust
-      i3lock
-      xclip
-    ];
-  };
-  security.pam.services.i3lock.enable = true;
   programs.dconf.enable = true;
-
-  # Configure keymap in X11
-  services.xserver.xkb = {
-    layout = "us,ru";
-    variant = "";
-    options = "grp:win_space_toggle";
-  };
 
   # Enable CUPS to print documents.
   services.printing.enable = true;
@@ -88,8 +66,6 @@
     #jack.enable = true;
     #media-session.enable = true;
   };
-
-  # services.xserver.libinput.enable = true;
 
   users.users."ganyaowl" = {
     isNormalUser = true;
@@ -118,8 +94,6 @@
     git
     xwayland-satellite
     libsecret
-    # --- i3
-    lxappearance
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
