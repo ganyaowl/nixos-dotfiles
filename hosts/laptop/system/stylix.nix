@@ -22,11 +22,14 @@
   };
 
   home-manager.users.ganyaowl.stylix.targets = {
+    fuzzel.enable = true;
     gtk.enable = true;
     i3.enable = true;
     kde.enable = true;
     kitty.enable = true;
+    mako.enable = true;
     qt.enable = true;
     rofi.enable = true;
+    waybar.enable = true;
   };
 }
