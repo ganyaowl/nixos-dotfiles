@@ -25,7 +25,7 @@ in {
 
       startup = [
         {
-          command = "${pkgs.nitrogen}/bin/nitrogen --restore";
+          command = ''${pkgs.feh}/bin/feh --no-fehbg --bg-fill "$HOME/Pictures/wallhaven-k8jvm7.jpg"'';
           always = true;
           notification = false;
         }
