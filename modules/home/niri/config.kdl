@@ -1,3 +1,5 @@
+prefer-no-csd
+
 input {
     keyboard {
         xkb {
@@ -19,6 +21,7 @@ output "eDP-1" {
 layout {
     gaps 16
     center-focused-column "never"
+    always-center-single-column
     preset-column-widths {
         proportion 0.33333
         proportion 0.5
@@ -27,7 +30,7 @@ layout {
     default-column-width { proportion 0.5; }
     focus-ring {
         width 4
-        active-color "#7fc8ff"
+        active-color "#83b8b1"
         inactive-color "#505050"
     }
     border {
