@@ -7,7 +7,6 @@
     waypaper
   ];
 
-  programs.fuzzel.enable = true;
   services.mako.enable = true;
 
   programs.waybar = {
