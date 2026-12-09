@@ -1,5 +1,6 @@
 * {
   border: none;
+  border-radius: 0;
   min-height: 0;
   font-family: "JetBrainsMono Nerd Font";
   font-size: 14px;
@@ -13,7 +14,6 @@ window#waybar {
 #workspaces, #cpu, #memory, #disk, #clock, #battery, #network, #pulseaudio {
   background: #2e3440;
   border-bottom: 1px solid #434c5e;
-  border-radius: 4px;
   margin: 2px 3px 4px;
   padding: 3px 7px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
@@ -29,7 +29,6 @@ window#waybar {
   margin: 3px 2px;
   padding: 0;
   border: 1px solid #7b879b;
-  border-radius: 3px;
   background: transparent;
   box-shadow: none;
 }
@@ -50,5 +49,4 @@ window#waybar {
 tooltip {
   background: #2e3440;
   color: #d8dee9;
-  border-radius: 4px;
 }
