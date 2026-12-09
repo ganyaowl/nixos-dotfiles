@@ -6,6 +6,11 @@
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
     # omp.url = "github:can1357/oh-my-pi";
 
+    stylix = {
+      url = "github:nix-community/stylix/release-26.11";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -35,6 +40,7 @@
         modules = [
           ./hosts/laptop
           home-manager.nixosModules.default
+          inputs.stylix.nixosModules.stylix
           {
             home-manager = {
               useGlobalPkgs = true;
