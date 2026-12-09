@@ -1,3 +1,5 @@
+@define-color active_workspace #83b8b1;
+
 * {
   border: none;
   border-radius: 0;
@@ -13,14 +15,14 @@ window#waybar {
 
 #workspaces, #cpu, #memory, #disk, #clock, #battery, #network, #pulseaudio {
   background: #2e3440;
-  border-bottom: 1px solid #434c5e;
+  border: 2px solid @active_workspace;
   margin: 2px 3px 4px;
-  padding: 3px 7px;
+  padding: 2px 7px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
 }
 
 #workspaces {
-  padding: 3px 5px;
+  padding: 2px 5px;
 }
 
 #workspaces button {
@@ -42,8 +44,8 @@ window#waybar {
 }
 
 #workspaces button.active {
-  background: #83b8b1;
-  border-color: #83b8b1;
+  background: @active_workspace;
+  border-color: @active_workspace;
 }
 
 tooltip {
