@@ -51,6 +51,10 @@ layout {
 spawn-at-startup "waybar"
 spawn-at-startup "waypaper" "--restore" "--backend" "swaybg"
 
+hotkey-overlay {
+    skip-at-startup
+}
+
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 window-rule {
