@@ -6,6 +6,9 @@
   programs.zk.enable = true;
 
   home.packages = with pkgs; [
+    # Browsers
+    librewolf
+
     # Desktop & Hardware control
     pavucontrol
 
