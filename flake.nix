@@ -3,11 +3,10 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
-    nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
     # omp.url = "github:can1357/oh-my-pi";
 
-    stylix = {
-      url = "github:nix-community/stylix/release-26.11";
+    yami = {
+      url = "github:Trendorin/yami";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -25,13 +24,11 @@
   outputs = {
     self,
     nixpkgs,
-    nixpkgs-unstable,
     home-manager,
     ...
   } @ inputs: let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
-    pkgs-unstable = nixpkgs-unstable.legacyPackages.${system};
   in {
     nixosConfigurations = {
       laptop = nixpkgs.lib.nixosSystem {
@@ -40,9 +37,10 @@
         modules = [
           ./hosts/laptop
           home-manager.nixosModules.default
-          inputs.stylix.nixosModules.stylix
+          inputs.yami.nixosModules.default
           {
             home-manager = {
+              sharedModules = [inputs.yami.homeManagerModules.default];
               useGlobalPkgs = true;
               useUserPackages = true;
               extraSpecialArgs = {inherit inputs;};

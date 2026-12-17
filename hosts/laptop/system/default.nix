@@ -1,7 +1,6 @@
 {pkgs, ...}: {
   imports = [
     ./hardware-configuration.nix
-    ./stylix.nix
   ];
 
   # Bootloader.
@@ -23,8 +22,6 @@
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
-  # Enable networking
-  networking.networkmanager.enable = true;
   services.tailscale.enable = true;
 
   # Set your time zone.
@@ -40,14 +37,6 @@
     extraLocales = [
       "ru_RU.UTF-8/UTF-8"
     ];
-  };
-
-  services.displayManager.ly = {
-    enable = true;
-    settings = {
-      animation = "doom";
-      hide_version_string = true;
-    };
   };
 
   programs.dconf.enable = true;
@@ -72,14 +61,11 @@
     description = "ganyaowl";
     extraGroups = ["networkmanager" "wheel"];
     shell = pkgs.zsh;
-    packages = with pkgs; [
-      wl-clipboard
-    ];
   };
 
   programs = {
     firefox.enable = true;
-    niri.enable = true;
+    yami.enable = true;
     zsh.enable = true;
   };
 
@@ -92,7 +78,6 @@
     neovim
     wget
     git
-    xwayland-satellite
     libsecret
   ];
 
@@ -107,14 +92,12 @@
   # List services that you want to enable:
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
-  services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
 
   fonts.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
   ];
 
-  hardware.bluetooth.enable = true;
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [

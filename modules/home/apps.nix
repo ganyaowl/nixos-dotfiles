@@ -7,8 +7,6 @@
 
   home.packages = with pkgs; [
     # Desktop & Hardware control
-    brightnessctl
-    playerctl
     pavucontrol
 
     # Media & Documents viewer
@@ -29,7 +27,6 @@
     kdePackages.ark
 
     # Utils
-    btop
     htop
     yt-dlp
     kdePackages.kate
