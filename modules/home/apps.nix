@@ -6,8 +6,9 @@
   programs.zk.enable = true;
 
   home.packages = with pkgs; [
-    # Browsers
+    # Browsing & messaging
     librewolf
+    telegram-desktop
 
     # Desktop & Hardware control
     pavucontrol
